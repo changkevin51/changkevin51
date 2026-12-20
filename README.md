@@ -3,10 +3,9 @@
 ### :grin: &nbsp;About Me
 
 - Mathematics student at the University of Waterloo
-- Find me in Ottawa, Ontario, Canada
+- Ottawa, Canada
 - Love coding and attending hackathons
 - Competitive Badminton Player!
-- Currently grinding Hack Club events
 
 
 <p align="center">
